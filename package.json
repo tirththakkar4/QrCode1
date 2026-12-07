@@ -1,0 +1,14 @@
+{
+  "name": "tirth-t-qr-hub",
+  "version": "1.0.0",
+  "description": "Tirth T QR Hub — Dynamic QR Code Generator, Activation, and Redirection System",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
