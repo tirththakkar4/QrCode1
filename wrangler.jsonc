@@ -1,8 +1,23 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "qrhub",
+  "main": "worker.js",
   "compatibility_date": "2026-12-15",
   "assets": {
-    "directory": "."
+    "directory": ".",
+    "binding": "ASSETS",
+    "include": [
+      "/*.html",
+      "/*.css",
+      "/*.js"
+    ],
+    "exclude": [
+      "/server.js",
+      "/worker.js",
+      "/test.js"
+    ]
+  },
+  "observability": {
+    "enabled": true
   }
 }
